@@ -23,19 +23,24 @@ use common::time;
 const INPUT: &str = include_str!("../input.txt");
 
 fn main() -> Result<()> {
-    println!("{}", time!(part1(INPUT)?));
-    println!("{}", time!(part2(INPUT)?));
+    let parsed = time!(parse(INPUT)?);
+    println!("{}", time!(part1(parsed)));
+    println!("{}", time!(part2(parsed)));
     Ok(())
 }
 
-fn part1(input: &str) -> Result<u64> {
-    let _ = input;
-    Ok(0)
+fn parse(input: &str) -> &str {
+    input
 }
 
-fn part2(input: &str) -> Result<u64> {
+fn part1(input: &str) -> u64 {
     let _ = input;
-    Ok(0)
+    0
+}
+
+fn part2(input: &str) -> u64 {
+    let _ = input;
+    0
 }
 
 #[cfg(test)]
@@ -46,12 +51,14 @@ mod tests {
 
     #[test]
     fn test_part1() {
-        assert_eq!(part1(EXAMPLE).unwrap(), 0);
+        let parsed = parse(EXAMPLE).unwrap();
+        assert_eq!(part1(parsed), -1);
     }
 
     #[test]
     fn test_part2() {
-        assert_eq!(part2(EXAMPLE).unwrap(), 0);
+        let parsed = parse(EXAMPLE).unwrap();
+        assert_eq!(part2(parsed), -1);
     }
 }
 "#;
