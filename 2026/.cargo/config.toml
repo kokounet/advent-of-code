@@ -1,0 +1,4 @@
+[alias]
+# `cargo day`      -> scaffold the next missing day
+# `cargo day 7`    -> scaffold day07
+day = "run -q -p xtask --"
