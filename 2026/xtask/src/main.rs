@@ -29,8 +29,8 @@ fn main() -> Result<()> {
     Ok(())
 }
 
-fn parse(input: &str) -> &str {
-    input
+fn parse(input: &str) -> Result<&str> {
+    Ok(input)
 }
 
 fn part1(input: &str) -> u64 {
@@ -52,13 +52,13 @@ mod tests {
     #[test]
     fn test_part1() {
         let parsed = parse(EXAMPLE).unwrap();
-        assert_eq!(part1(parsed), -1);
+        assert_eq!(part1(parsed), 1);
     }
 
     #[test]
     fn test_part2() {
         let parsed = parse(EXAMPLE).unwrap();
-        assert_eq!(part2(parsed), -1);
+        assert_eq!(part2(parsed), 1);
     }
 }
 "#;
