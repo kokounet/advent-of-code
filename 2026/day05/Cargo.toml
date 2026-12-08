@@ -1,0 +1,15 @@
+[package]
+name = "day05"
+version.workspace = true
+authors.workspace = true
+description.workspace = true
+edition.workspace = true
+
+[dependencies]
+anyhow.workspace = true
+common.workspace = true
+itertools.workspace = true
+nom = "8.0.0"
+
+[lints]
+workspace = true
