@@ -1,0 +1,17 @@
+[package]
+name = "day07"
+version.workspace = true
+authors.workspace = true
+description.workspace = true
+edition.workspace = true
+
+[dependencies]
+anyhow.workspace = true
+common.workspace = true
+glam.workspace = true
+nom = "8.0.0"
+petgraph = "0.8.3"
+smol_str = "0.3.7"
+
+[lints]
+workspace = true
